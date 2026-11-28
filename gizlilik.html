@@ -8,8 +8,9 @@
 <link rel="icon" href="ikon.png">
 <style>
   :root {
-    --zemin: #120E1F; --yuzey: #1E1730; --cizgi: #3D3160;
-    --metin: #EDE6F5; --soluk: #A99BC4; --altin: #D9B25C; --koyu-altin: #A8843A;
+    /* Uygulamanın "Mum ışığı" teması (src/theme.ts). */
+    --zemin: #2A2128; --yuzey: #352B33; --cizgi: #40353E;
+    --metin: #F4EAE2; --soluk: #C2B3AE; --altin: #EDC394; --koyu-altin: #C99B6A;
   }
   * { box-sizing: border-box; }
   body {
@@ -26,10 +27,10 @@
   li::marker { color: var(--koyu-altin); }
   .soluk { color: var(--soluk); font-size: 14px; }
   .kahraman { text-align: center; padding: 32px 0 8px; }
-  .kahraman img { width: 112px; height: 112px; border-radius: 26px; }
+  .kahraman img { width: 112px; height: 112px; border-radius: 28px; }
   .kahraman p { color: var(--soluk); font-size: 18px; margin: 0; }
   .kart {
-    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 20px;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 26px;
     padding: 16px 20px; margin-top: 16px;
   }
   .kart h3 { margin: 0 0 4px; font-size: 17px; }
@@ -42,7 +43,7 @@
 <main>
 <a class="geri" href="./">← Astro Parti</a>
 <h1>Gizlilik politikası</h1>
-<p class="soluk">Son güncelleme: 21 Kasım 2026</p>
+<p class="soluk">Son güncelleme: 28 Kasım 2026</p>
 <h2>Kısaca</h2>
 <ul>
   <li>Astro Parti, doğum bilgilerini yalnızca telefonunda tutar; tanışma kartında doğum tarihin değil, yalnızca yaşın görünür. Hesap açmazsan kişisel bilgilerin sunucularımıza hiç gelmez.</li>
@@ -71,12 +72,16 @@
   <li>Hangi bildirim türlerini kapattığın (mesajlar, eşleşmeler, etkinlik hatırlatmaları, günlük öneriler).</li>
   <li>Mesajla beğendiğinde bıraktığın not (karşı taraf destesinde görür; eşleşirseniz sohbetin ilk mesajı olur) ve öne çıktığın zamanlar.</li>
   <li>Eşleştiğin kişiyle sohbette oynadığın oyunlar: Bu mu o mu? seçimlerin ve İki Doğru Bir Yalan cümlelerin ve tahminlerin.</li>
+  <li>Sohbetlerinin mumu: 48 saat yazışılmayınca mum söner, bunun için son mesajın zamanı kullanılır. Mumu nazikçe söndürürsen bunu senin yaptığın, zamanı ve seçtiğin kibar not da kaydedilir.</li>
+  <li>Yeni eşleşmedeki ilk soruya verdiğin cevap. İkiniz de cevaplayana kadar gizli kalır, sonra iki cevap sohbete mesaj olarak düşer.</li>
+  <li>“Bir el oynayalım mı?” davetlerin: kimi davet ettiğin, kurulan masa, davetin durumu (bekliyor, kabul, ret, süresi doldu) ve zamanı. Günde en çok 3 davet sayılabilsin diye tutulur.</li>
+  <li>Rastgele eşleş’te ya da Tanışarak Oyna’da sıraya girdiğinde, eşleşene ya da vazgeçene kadar sıra kaydın (beklediğin masa ve seçtiysen oyun).</li>
   <li>18 yaşından büyük olduğunu onayladığın zaman (uygun kişiler ve oyun odaları için).</li>
   <li>Kazandığın rozetler ve kazandığın tarih. Rozetler telefonunda hesaplanır; sunucuya yalnızca hangi rozeti kazandığın gider.</li>
   <li>Oyun odalarındaki hamlelerin ve oda sohbetindeki mesajların. Oda boşalınca oda ve sohbeti silinir.</li>
   <li>Biten ellerden kazandığın lig puanları (hangi oyun, kaç puan, kazanıp kazanmadığın ve zamanı).</li>
   <li>Katıldığın Element ve Burç Savaşlarının sonuçları: takımın, puanın ve takımının kazanıp kazanmadığı (rozetler için).</li>
-  <li>Katıldığın etkinliklerin sonuçları (Son Kalan Kazanır, turnuvalar, Hızlı Tanışma; rozetler için) ve hangi etkinlikler için hatırlatma istediğin.</li>
+  <li>Katıldığın etkinliklerin sonuçları (Son Kalan Kazanır, Parti Gecesi, turnuvalar, Hızlı Tanışma; rozetler ve ödüller için) ve hangi etkinlikler için hatırlatma istediğin.</li>
   <li>Günün Bulmacası’ndaki tahminlerin ve sonucun (kaç denemede çözdüğün, ne zaman bitirdiğin; günlük sıralama ve seri için). Çözenler listesinde takma adın ve skorun görünür.</li>
   <li>Haftanın Sorusu’na verdiğin cevap. Diğer kullanıcılar toplam dağılımı görür; seninle aynı cevabı verenlerin kartında yalnızca seçtiğin seçenek yazar.</li>
   <li>Hızlı Tanışma’da eşinle yazıştığın mesajlar ve verdiğin “Beğendim / Geç” kararı. Mesajlar etkinlik odası kapanınca (en geç birkaç saat içinde) silinir.</li>
@@ -101,6 +106,8 @@
   <li>Uygun kişiler kartın açıkken takma adın, yaşın, simgen, profil fotoğrafların, &quot;hakkımda&quot; yazın, profil sorusu cevapların, Güneş burcun, yükselenin ve eklediysen ilin, burcu seninkiyle uyumlu ve tercihleri karşılıklı uyan kişilere gösterilir. Cinsiyetin, kimleri görmek istediğin ve yaş aralığın kimseye gösterilmez; yalnızca bu eşleştirme için kullanılır.</li>
   <li>Sohbette oynadığın oyunların cevaplarını yalnızca sen ve o kişi görürsünüz; karşı tarafın cevabı ikiniz de oynayınca açılır.</li>
   <li>Kimi sağa kaydırdığını kimse görmez. İkiniz de sağa kaydırırsanız eşleşme yalnızca ikinize gösterilir.</li>
+  <li>İlk soruya verdiğin cevabı karşı taraf ancak kendisi de cevaplayınca görür. Mumu nazikçe söndürürsen seçtiğin not ona bildirim olarak gider.</li>
+  <li>“Bir el oynayalım mı?” diye davet ettiğin kişi takma adını, fotoğrafını ve oyunun adını görür. Daveti geri çevirirse sana söylenmez; davet yalnızca kapanır.</li>
   <li>Davet linkini açan kişi, hesabı olmasa da yalnızca takma adını, simgeni ve göstermeyi seçtiğin burçlarını görür.</li>
   <li>Özel mesajlarını yalnızca sen ve mesajlaştığın kişi görürsünüz. Mesajlar uçtan uca şifreli değildir; şikâyet edilen mesajlar kötüye kullanımı önlemek için incelenebilir.</li>
   <li>Fotoğraflar hızlı açılsın diye herkese açık bağlantılarla saklanır; bağlantıyı bilen biri fotoğrafı görebilir.</li>
@@ -114,7 +121,7 @@
 <ul>
   <li>Supabase: hesaplar, topluluk verileri ve fotoğraflar. Sunucular Almanya’da (Frankfurt, Avrupa Birliği) bulunur.</li>
   <li>Google: yalnızca Google ile giriş yapmayı seçersen, girişi doğrulamak için.</li>
-  <li>Expo: bildirimlere izin verirsen, anlık bildirimleri (beğeni, yorum, takip, mesaj, eşleşme, haftalık lig sıran ve ödülün) telefonuna ulaştırmak için. Bildirimde gönderenin takma adı ve mesajın ya da yorumun ilk birkaç satırı bulunur; Expo bunu Google’ın ya da Apple’ın bildirim servisi üzerinden iletir.</li>
+  <li>Expo: bildirimlere izin verirsen, anlık bildirimleri (beğeni, yorum, takip, mesaj, eşleşme, bir el daveti, haftalık lig sıran ve ödülün) telefonuna ulaştırmak için. Bildirimde gönderenin takma adı ve mesajın ya da yorumun ilk birkaç satırı bulunur; Expo bunu Google’ın ya da Apple’ın bildirim servisi üzerinden iletir.</li>
   <li>Google AdMob: yalnızca ödüllü reklam izlersen, reklamı göstermek için. Reklamlar kişiselleştirilmemiş olarak istenir; AdMob reklamı gösterirken cihaz ve uygulama bilgilerini işleyebilir.</li>
   <li>Apple App Store, Google Play ve RevenueCat: yalnızca yıldız, VIP ya da sezon pass’i satın alırsan, ödemeyi işlemek ve doğrulamak için. Kart ve ödeme bilgilerin bize gelmez; RevenueCat’e hesap kimliğin ve aldığın ürün gider.</li>
   <li>Bu şirketler bilgilerini yalnızca bu hizmetleri sunmak için işler.</li>
@@ -130,7 +137,7 @@
 <h2>Ne kadar saklıyoruz, nasıl silersin</h2>
 <ul>
   <li>Hesap bilgilerin hesabın açık olduğu sürece saklanır.</li>
-  <li>Profil sekmesindeki &quot;Hesabımı sil&quot; ile hesabın, profilin ve fotoğrafların, tanışma kartın, kaydırmaların, beğeni notların ve öne çıkmaların, özel mesajların, mesaj isteklerin ve sohbet oyunların, profil bakışların, doğrulama kaydın ve selfie’n, paylaşımların, yorumların, beğenilerin, takiplerin, rozetlerin, günün sorusu, haftanın sorusu ve Günün Bulmacası cevapların, davet kaydın, lig puanların, takım savaşı ve etkinlik sonuçların, etkinlik hatırlatmaların ve bildirim tercihlerin, yıldızların, kozmetiklerin, VIP üyeliğin, sezon pass’in ve sezon ödüllerin ve uygulamayı açtığın günlerin kaydı anında ve kalıcı olarak silinir. Kullanılmamış yıldızlar geri getirilemez.</li>
+  <li>Profil sekmesindeki &quot;Hesabımı sil&quot; ile hesabın, profilin ve fotoğrafların, tanışma kartın, kaydırmaların, beğeni notların ve öne çıkmaların, özel mesajların, mesaj isteklerin ve sohbet oyunların, sohbetlerinin mumları ve söndürme notların, ilk soru cevapların, bir el davetlerin ve eşleşme sıra kaydın, profil bakışların, doğrulama kaydın ve selfie’n, paylaşımların, yorumların, beğenilerin, takiplerin, rozetlerin, günün sorusu, haftanın sorusu ve Günün Bulmacası cevapların, davet kaydın, lig puanların, takım savaşı ve etkinlik sonuçların, etkinlik hatırlatmaların ve bildirim tercihlerin, yıldızların, kozmetiklerin, VIP üyeliğin, sezon pass’in ve sezon ödüllerin ve uygulamayı açtığın günlerin kaydı anında ve kalıcı olarak silinir. Kullanılmamış yıldızlar geri getirilemez.</li>
   <li>Uygulamaya ulaşamıyorsan hesabının silinmesini bize yazarak isteyebilirsin: astropartidestek@gmail.com. Giriş yaptığın e-posta adresinden yazman yeterli; en geç 30 gün içinde sileriz.</li>
   <li>Tek bir paylaşımını, yorumunu ya da gönderdiğin bir mesajı istediğin an silebilirsin. Uygun kişiler kartını da hesabını silmeden kapatabilirsin.</li>
   <li>Satın alma kayıtları App Store, Google Play ve RevenueCat’te bu şirketlerin yasal saklama süreleri boyunca kalabilir.</li>
@@ -146,7 +153,7 @@
 <h2>Çocuklar</h2>
 <ul>
   <li>Astro Parti 18 yaş ve üstü içindir; 18 yaşından küçüklerin hesap açmaması gerekir.</li>
-  <li>Telefonundaki doğum tarihine göre 18 yaşından küçük görünenlere Uyumlular ve oyun odaları kapalıdır; tanışma kartına 18 yaşından küçük yaş kaydedilemez.</li>
+  <li>Telefonundaki doğum tarihine göre 18 yaşından küçük görünenlere Tanış ve oyun odaları kapalıdır; tanışma kartına 18 yaşından küçük yaş kaydedilemez.</li>
 </ul>
 <h2>Değişiklikler</h2>
 <ul>

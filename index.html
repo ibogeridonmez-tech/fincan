@@ -8,8 +8,9 @@
 <link rel="icon" href="ikon.png">
 <style>
   :root {
-    --zemin: #120E1F; --yuzey: #1E1730; --cizgi: #3D3160;
-    --metin: #EDE6F5; --soluk: #A99BC4; --altin: #D9B25C; --koyu-altin: #A8843A;
+    /* Uygulamanın "Mum ışığı" teması (src/theme.ts). */
+    --zemin: #2A2128; --yuzey: #352B33; --cizgi: #40353E;
+    --metin: #F4EAE2; --soluk: #C2B3AE; --altin: #EDC394; --koyu-altin: #C99B6A;
   }
   * { box-sizing: border-box; }
   body {
@@ -26,10 +27,10 @@
   li::marker { color: var(--koyu-altin); }
   .soluk { color: var(--soluk); font-size: 14px; }
   .kahraman { text-align: center; padding: 32px 0 8px; }
-  .kahraman img { width: 112px; height: 112px; border-radius: 26px; }
+  .kahraman img { width: 112px; height: 112px; border-radius: 28px; }
   .kahraman p { color: var(--soluk); font-size: 18px; margin: 0; }
   .kart {
-    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 20px;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 26px;
     padding: 16px 20px; margin-top: 16px;
   }
   .kart h3 { margin: 0 0 4px; font-size: 17px; }
@@ -45,12 +46,14 @@
   <h1>Astro Parti</h1>
   <p>Burcuna göre tanış, oyunla buz kır</p>
 </div>
-<div class="kart"><h3>💞 Burcuna uygun kişilerle tanış</h3><p>Burcu ve yükseleni seninle uyumlu kişileri yaşı ve fotoğraflarıyla kart kart gör. İkiniz de beğenirseniz eşleşirsiniz; eşleşmeden kimse sana yazamaz.</p></div>
-<div class="kart"><h3>🎲 Oyunla buz kır</h3><p>Eşleştiğin kişiyi Tavla, Okey, XOX ya da Dört Taş masasına çağır; sohbette “Bu mu o mu?” oyna. İstersen arkadaşlarınla oda açıp 11 oyundan birini oyna.</p></div>
-<div class="kart"><h3>🏆 Her akşam etkinlik</h3><p>Hızlı Tanışma, Son Kalan Kazanır, Burç ve Element savaşları; hafta sonu Tavla ve Okey turnuvaları.</p></div>
-<div class="kart"><h3>🧩 Her gün yeni bir şey</h3><p>Günün Bulmacası, Günün Burcu, Haftanın Sorusu ve günün sorusu; dolunayda 2 kat beğeni.</p></div>
-<div class="kart"><h3>✔︎ Güvenli tanışma</h3><p>Selfie ile doğrulanmış profiller, şikâyet ve engelleme; 18 yaşından küçüklere kapalı.</p></div>
-<div class="kart"><h3>⭐ VIP</h3><p>Seni beğenenleri ve profiline bakanları gör, sınırsız beğen, geçtiğini geri al.</p></div>
+<div class="kart"><h3>Burcuna uygun kişilerle tanış</h3><p>Burcu ve yükseleni seninle uyumlu kişileri yaşı ve fotoğraflarıyla kart kart gör. İkiniz de beğenirseniz eşleşirsiniz; eşleşmeden kimse sana yazamaz. İstersen beğenmeden önce “Bir el oynayalım mı?” de.</p></div>
+<div class="kart"><h3>Mumlar yanar</h3><p>Her eşleşmede bir mum yanar; 48 saat yazışılmazsa söner, birlikte bir el oynayınca yeniden yanar. Aynı anda en çok 5 mum: az ama gerçek sohbetler.</p></div>
+<div class="kart"><h3>İlk soru aynı anda açılır</h3><p>Eşleşince ikiniz de aynı soruya cevap verirsiniz; cevaplar ikisi de gelince birlikte açılır. “Selam, nasılsın” yok.</p></div>
+<div class="kart"><h3>Oyunla buz kır</h3><p>Rastgele eşleş’e bas, biriyle 1’e 1 oyna. Eşleştiğin kişiyi sohbetten Tavla, Okey, XOX ya da Dört Taş masasına çağır. 13 oyun var; en yenisi dört elementli kart oyunu Retro.</p></div>
+<div class="kart"><h3>Her akşam etkinlik</h3><p>Hızlı Tanışma, Son Kalan Kazanır, beş oyunluk Parti Gecesi, Tavla ve Okey turnuvaları. Dolunay ve yeni ay gecelerinde ödüller iki kat.</p></div>
+<div class="kart"><h3>Her gün yeni bir şey</h3><p>Günün Bulmacası, Günün Burcu, Haftanın Sorusu ve günün sorusu; dolunayda iki kat beğeni.</p></div>
+<div class="kart"><h3>Güvenli tanışma</h3><p>Selfie ile doğrulanmış profiller, şikâyet ve engelleme; 18 yaşından küçüklere kapalı.</p></div>
+<div class="kart"><h3>VIP</h3><p>Seni beğenenleri ve profiline bakanları gör, sınırsız beğen, geçtiğini geri al.</p></div>
 <p class="soluk" style="text-align:center;margin-top:24px">Yakında Google Play’de ve App Store’da.</p>
 <footer class="soluk">İletişim: <a href="mailto:astropartidestek@gmail.com">astropartidestek@gmail.com</a> · <a href="gizlilik.html">Gizlilik politikası</a> · <a href="hesap-silme.html">Hesabını silme</a> · 18 yaş ve üstü içindir.</footer>
 </main>
